@@ -27,7 +27,7 @@ document.addEventListener("DOMContentLoaded", () => {
           <p><strong>Schedule:</strong> ${details.schedule}</p>
           <p><strong>Availability:</strong> ${spotsLeft} spots left</p>
         `;
-
+        #hi
         const participantsHeading = document.createElement("h5");
         participantsHeading.className = "participants-heading";
         participantsHeading.textContent = "Participants";
